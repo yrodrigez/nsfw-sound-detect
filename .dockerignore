@@ -1,0 +1,12 @@
+.git
+.gitignore
+.claude
+.agents
+tests
+__pycache__
+*.pyc
+*.pyo
+*.egg-info
+.ipynb_checkpoints
+*.ipynb
+skills-lock.json

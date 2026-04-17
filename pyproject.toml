@@ -1,0 +1,10 @@
+[project]
+name = "nsfw-sound-detect"
+version = "0.1.0"
+description = "Audio tagging service (PANNs) with FastAPI + nginx."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+asyncio_mode = "auto"

@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m pytest tests/unit/interface/test_vision_mapper.py)"
+    ]
+  }
+}
